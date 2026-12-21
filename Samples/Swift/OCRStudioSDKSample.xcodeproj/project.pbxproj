@@ -1,0 +1,461 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B0000000000000000000201 /* KYC_config.json in Resources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000200 /* KYC_config.json */; };
+		B0000000000000000000202 /* KYC_config.json in Resources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000200 /* KYC_config.json */; };
+		B0000000000000000000101 /* OCRStudioCore in Frameworks */ = {isa = PBXBuildFile; productRef = B0000000000000000000001 /* OCRStudioCore */; };
+		B0000000000000000000102 /* OCRStudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = B0000000000000000000002 /* OCRStudioKit */; };
+		1215F62324BF6156003A6838 /* ImageViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1215F62224BF6156003A6838 /* ImageViewCell.swift */; };
+		12556B5024C86BA900E44AE2 /* FieldNameLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12556B4F24C86BA900E44AE2 /* FieldNameLabel.swift */; };
+		1266A0C924C05BE9006898A9 /* DocumentTypeCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1266A0C824C05BE9006898A9 /* DocumentTypeCell.swift */; };
+		12EAC5BC24780B5600E750A4 /* TextFieldCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12EAC5BB24780B5500E750A4 /* TextFieldCell.swift */; };
+		12EAC5BE24785C6A00E750A4 /* DocumentTypesListController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12EAC5BD24785C6A00E750A4 /* DocumentTypesListController.swift */; };
+		A76534B72C2B2DC500E312B5 /* NFCPassportReader in Frameworks */ = {isa = PBXBuildFile; productRef = A76534B62C2B2DC500E312B5 /* NFCPassportReader */; };
+		A79965812B3D9285005813D1 /* OCRStudioSDKSampleViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A799657F2B3D9284005813D1 /* OCRStudioSDKSampleViewController.swift */; };
+		A79965822B3D9285005813D1 /* OCRStudioSDKSampleAppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A79965802B3D9284005813D1 /* OCRStudioSDKSampleAppDelegate.swift */; };
+		A7B39BB32D032A72006F1D99 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A7B39BB22D032A72006F1D99 /* Assets.xcassets */; };
+		A7B39BB42D032A72006F1D99 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A7B39BB22D032A72006F1D99 /* Assets.xcassets */; };
+		A9B97E86298D47900039FA13 /* config in Resources */ = {isa = PBXBuildFile; fileRef = A9B97E85298D47900039FA13 /* config */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1215F62224BF6156003A6838 /* ImageViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageViewCell.swift; sourceTree = "<group>"; };
+		12556B4F24C86BA900E44AE2 /* FieldNameLabel.swift */ = {isa = PBXFileReference; indentWidth = 2; lastKnownFileType = sourcecode.swift; path = FieldNameLabel.swift; sourceTree = "<group>"; tabWidth = 2; };
+		1266A0C824C05BE9006898A9 /* DocumentTypeCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentTypeCell.swift; sourceTree = "<group>"; };
+		12EAC5BB24780B5500E750A4 /* TextFieldCell.swift */ = {isa = PBXFileReference; indentWidth = 2; lastKnownFileType = sourcecode.swift; path = TextFieldCell.swift; sourceTree = "<group>"; tabWidth = 2; };
+		12EAC5BD24785C6A00E750A4 /* DocumentTypesListController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentTypesListController.swift; sourceTree = "<group>"; };
+		8402F2F81F7ACC9F00BAE922 /* OCRStudioSDKSample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OCRStudioSDKSample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		845FFD1A1F8504F7001CB33D /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A76534B42C2B1DA800E312B5 /* OCRStudioSDKSample.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OCRStudioSDKSample.entitlements; sourceTree = "<group>"; };
+		B0000000000000000000200 /* KYC_config.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = KYC_config.json; sourceTree = "<group>"; };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		A799657F2B3D9284005813D1 /* OCRStudioSDKSampleViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.swift; path = OCRStudioSDKSampleViewController.swift; sourceTree = "<group>"; tabWidth = 2; };
+		A79965802B3D9284005813D1 /* OCRStudioSDKSampleAppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OCRStudioSDKSampleAppDelegate.swift; sourceTree = "<group>"; };
+		A7B39BB22D032A72006F1D99 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+
+
+		A9B97E85298D47900039FA13 /* config */ = {isa = PBXFileReference; lastKnownFileType = folder; name = config; path = ../../config; sourceTree = "<group>"; };
+
+
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8402F2F51F7ACC9E00BAE922 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A76534B72C2B2DC500E312B5 /* NFCPassportReader in Frameworks */,
+				B0000000000000000000101 /* OCRStudioCore in Frameworks */,
+				B0000000000000000000102 /* OCRStudioKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1215F62124BF6135003A6838 /* ResultTableViewController */ = {
+			isa = PBXGroup;
+			children = (
+				12EAC5BB24780B5500E750A4 /* TextFieldCell.swift */,
+				1215F62224BF6156003A6838 /* ImageViewCell.swift */,
+				12556B4F24C86BA900E44AE2 /* FieldNameLabel.swift */,
+			);
+			path = ResultTableViewController;
+			sourceTree = "<group>";
+		};
+		1266A0C724C05BA5006898A9 /* DocumentTypesTableViewController */ = {
+			isa = PBXGroup;
+			children = (
+				12EAC5BD24785C6A00E750A4 /* DocumentTypesListController.swift */,
+				1266A0C824C05BE9006898A9 /* DocumentTypeCell.swift */,
+			);
+			path = DocumentTypesTableViewController;
+			sourceTree = "<group>";
+		};
+		8402F2EF1F7ACC9E00BAE922 = {
+			isa = PBXGroup;
+			children = (
+				A7B39BB22D032A72006F1D99 /* Assets.xcassets */,
+				A9B97E85298D47900039FA13 /* config */,
+				845FFD141F8504F7001CB33D /* OCRStudioSDKSample */,
+				8402F2F91F7ACC9F00BAE922 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8402F2F91F7ACC9F00BAE922 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8402F2F81F7ACC9F00BAE922 /* OCRStudioSDKSample.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		845FFD141F8504F7001CB33D /* OCRStudioSDKSample */ = {
+			isa = PBXGroup;
+			children = (
+				B0000000000000000000200 /* KYC_config.json */,
+				A76534B42C2B1DA800E312B5 /* OCRStudioSDKSample.entitlements */,
+				A79965802B3D9284005813D1 /* OCRStudioSDKSampleAppDelegate.swift */,
+				A799657F2B3D9284005813D1 /* OCRStudioSDKSampleViewController.swift */,
+				1266A0C724C05BA5006898A9 /* DocumentTypesTableViewController */,
+				1215F62124BF6135003A6838 /* ResultTableViewController */,
+				845FFD1A1F8504F7001CB33D /* Info.plist */,
+			);
+			path = OCRStudioSDKSample;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8402F2F71F7ACC9E00BAE922 /* OCRStudioSDKSample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8402F30A1F7ACC9F00BAE922 /* Build configuration list for PBXNativeTarget "OCRStudioSDKSample" */;
+			buildPhases = (
+				8402F2F41F7ACC9E00BAE922 /* Sources */,
+				8402F2F51F7ACC9E00BAE922 /* Frameworks */,
+				8402F2F61F7ACC9E00BAE922 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OCRStudioSDKSample;
+			packageProductDependencies = (
+				A76534B62C2B2DC500E312B5 /* NFCPassportReader */,
+				B0000000000000000000001 /* OCRStudioCore */,
+				B0000000000000000000002 /* OCRStudioKit */,
+			);
+			productName = "ocr-swift";
+			productReference = 8402F2F81F7ACC9F00BAE922 /* OCRStudioSDKSample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8402F2F01F7ACC9E00BAE922 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0900;
+				LastUpgradeCheck = 1250;
+				ORGANIZATIONNAME = ai.ocrstudio;
+				TargetAttributes = {
+					8402F2F71F7ACC9E00BAE922 = {
+						CreatedOnToolsVersion = 9.0;
+						LastSwiftMigration = 1100;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 8402F2F31F7ACC9E00BAE922 /* Build configuration list for PBXProject "OCRStudioSDKSample" */;
+			compatibilityVersion = "Xcode 8.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8402F2EF1F7ACC9E00BAE922;
+			packageReferences = (
+				A76534B52C2B2DC500E312B5 /* XCRemoteSwiftPackageReference "NFCPassportReader" */,
+				B0000000000000000000010 /* XCLocalSwiftPackageReference "OCRStudio" */,
+			);
+			productRefGroup = 8402F2F91F7ACC9F00BAE922 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8402F2F71F7ACC9E00BAE922 /* OCRStudioSDKSample */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8402F2F61F7ACC9E00BAE922 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0000000000000000000201 /* KYC_config.json in Resources */,
+				A7B39BB42D032A72006F1D99 /* Assets.xcassets in Resources */,
+				A9B97E86298D47900039FA13 /* config in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8402F2F41F7ACC9E00BAE922 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A79965822B3D9285005813D1 /* OCRStudioSDKSampleAppDelegate.swift in Sources */,
+				1266A0C924C05BE9006898A9 /* DocumentTypeCell.swift in Sources */,
+				1215F62324BF6156003A6838 /* ImageViewCell.swift in Sources */,
+				12EAC5BE24785C6A00E750A4 /* DocumentTypesListController.swift in Sources */,
+				12EAC5BC24780B5600E750A4 /* TextFieldCell.swift in Sources */,
+				A79965812B3D9285005813D1 /* OCRStudioSDKSampleViewController.swift in Sources */,
+				12556B5024C86BA900E44AE2 /* FieldNameLabel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		8402F3081F7ACC9F00BAE922 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8402F3091F7ACC9F00BAE922 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8402F30B1F7ACC9F00BAE922 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = OCRStudioSDKSample/OCRStudioSDKSample.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEFINES_MODULE = NO;
+				DEVELOPMENT_TEAM = 6Y3283FU97;
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GCC_C_LANGUAGE_STANDARD = "compiler-default";
+				INFOPLIST_FILE = "$(SRCROOT)/OCRStudioSDKSample/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_SWIFT_FLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = ai.ocrstudio.swiftocrsample;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8402F30C1F7ACC9F00BAE922 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = OCRStudioSDKSample/OCRStudioSDKSample.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEFINES_MODULE = NO;
+				DEVELOPMENT_TEAM = 6Y3283FU97;
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GCC_C_LANGUAGE_STANDARD = "compiler-default";
+				INFOPLIST_FILE = "$(SRCROOT)/OCRStudioSDKSample/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				OTHER_SWIFT_FLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = ai.ocrstudio.swiftocrsample;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8402F2F31F7ACC9E00BAE922 /* Build configuration list for PBXProject "OCRStudioSDKSample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8402F3081F7ACC9F00BAE922 /* Debug */,
+				8402F3091F7ACC9F00BAE922 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8402F30A1F7ACC9F00BAE922 /* Build configuration list for PBXNativeTarget "OCRStudioSDKSample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8402F30B1F7ACC9F00BAE922 /* Debug */,
+				8402F30C1F7ACC9F00BAE922 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B0000000000000000000010 /* XCLocalSwiftPackageReference "OCRStudio" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../OCRStudio;
+		};
+/* End XCLocalSwiftPackageReference section */
+/* Begin XCRemoteSwiftPackageReference section */
+		A76534B52C2B2DC500E312B5 /* XCRemoteSwiftPackageReference "NFCPassportReader" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AndyQ/NFCPassportReader";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.1.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B0000000000000000000001 /* OCRStudioCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B0000000000000000000010 /* XCLocalSwiftPackageReference "OCRStudio" */;
+			productName = OCRStudioCore;
+		};
+		B0000000000000000000002 /* OCRStudioKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B0000000000000000000010 /* XCLocalSwiftPackageReference "OCRStudio" */;
+			productName = OCRStudioKit;
+		};
+		A76534B62C2B2DC500E312B5 /* NFCPassportReader */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A76534B52C2B2DC500E312B5 /* XCRemoteSwiftPackageReference "NFCPassportReader" */;
+			productName = NFCPassportReader;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8402F2F01F7ACC9E00BAE922 /* Project object */;
+}
+
